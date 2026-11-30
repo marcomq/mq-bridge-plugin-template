@@ -41,6 +41,6 @@
     "mq-bridge": ">=1.6.0"
   },
   "devDependencies": {
-    "mq-bridge": "1.6.1"
+    "mq-bridge": "1.6.2"
   }
 }
