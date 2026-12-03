@@ -5,7 +5,7 @@
 
 use mq_bridge::errors::PublisherError;
 use mq_bridge::plugin::load_endpoint_plugin;
-use mq_bridge::plugin::test_support::{build_plugin_cdylib, StubHttpServer};
+use mq_bridge::plugin::test_support::{StubHttpServer, build_plugin_cdylib};
 use mq_bridge::traits::CustomEndpointFactory;
 use mq_bridge::{CanonicalMessage, SentBatch};
 use mq_bridge_myendpoint::MyendpointFactory;
